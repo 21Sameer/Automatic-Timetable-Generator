@@ -1,0 +1,40 @@
+### Frontend (React/Next.js)
+react
+react-dom
+next
+typescript
+tailwindcss
+postcss
+autoprefixer
+eslint
+@headlessui/react
+@heroicons/react
+@types/react
+@types/react-dom
+@types/node
+### Core Django & REST
+Django>=4.2
+djangorestframework>=3.14.0
+reportlab>=4.0.0
+pytz
+sqlparse
+
+### CORS & Environment
+django-cors-headers
+django-environ
+
+### WSGI Server
+gunicorn
+
+### Database (choose one)
+psycopg2-binary  # For PostgreSQL, remove if using SQLite only
+# mysqlclient     # For MySQL, uncomment if needed
+
+### Images
+Pillow
+
+### PDF Export Helpers (optional)
+openpyxl
+
+### Optional for development
+ipython
